@@ -10,14 +10,14 @@
     color: #D9E0EE;
     font-family: JetBrainsMono Nerd Font;
     font-size: 24px;
-    margin-right: 19px;
-    margin-left: 19px;
+    margin-right: 10px;
+    margin-left: 10px;
 }
 
 /* tooltip */
 tooltip
 {
-    background-color: #161320;
+    background-color: #181926;
     font-family: JetBrainsMono Nerd Font;
     font-size: 12px;
 }
@@ -25,7 +25,7 @@ tooltip
 /* bar */
 .bar
 {
-    background-color: #161320;
+    background-color: #181926;
 }
 
 /* time*/
@@ -35,7 +35,7 @@ tooltip
 }
 .time-label
 {
-    color: #D9E0EE;
+    color: #91d7e3;
     font-family: JetBrainsMono Nerd Font;
     font-size: 18px;
 }
@@ -56,7 +56,7 @@ tooltip
 }
 .cpu-and-mem
 {
-    background-color: #161320;
+    background-color: #181926;
     border-radius: 16px;
     margin-right: 20px;
 }
@@ -90,7 +90,7 @@ tooltip
 }
 .micbar trough highlight
 {
-    background-color: #FAE3B0;
+    background-color: #eed49f;
     border-radius: 10px;
 }
 
@@ -160,7 +160,7 @@ scale trough
 
 .power-icon
 {
-    color: #F28FAD;
+    color: #c6a0f6;
     font-family: JetBrainsMono Nerd Font;
     font-size: 20px;
     margin-right: 10px;
@@ -175,7 +175,7 @@ scale trough
 
 .lock-btn:hover
 {
-    color: #F28FAD;
+    color: #c6a0f6;
     font-family: JetBrainsMono Nerd Font;
     font-size: 50px;
 }
@@ -189,7 +189,7 @@ scale trough
 
 .power-btn:hover
 {
-    color: #F28FAD;
+    color: #c6a0f6;
     font-family: JetBrainsMono Nerd Font;
     font-size: 50px;
 }
@@ -203,14 +203,14 @@ scale trough
 
 .restart-btn:hover
 {
-    color: #F28FAD;
+    color: #c6a0f6;
     font-family: JetBrainsMono Nerd Font;
     font-size: 50px;
 }
 
 .powermenu
 {
-    background-color: #161320;
+    background-color: #181926;
     border-radius: 15px;
     border: 5px solid #302D41;
 }
@@ -227,7 +227,7 @@ scale trough
 
 .launchermenu
 {
-    background-color: #161320;
+    background-color: #181926;
     border-radius: 15px;
     border: 5px solid #302D41;
 }
@@ -236,6 +236,7 @@ scale trough
 {
     margin-top: 10px;
     margin-left: 10px;
+    color: #7dc4e4;
 }
 
 .launcher-pfp-label
@@ -263,8 +264,29 @@ scale trough
 
 .launcher-btn:hover
 {
-    color: #F28FAD;
+    color: #c6a0f6;
     font-family: JetBrainsMono Nerd Font;
     font-size: 50px;
     margin-top: 80px;
+}
+
+.weather
+{
+    color: #b7bdf8;
+    font-family: JetBrainsMono Nerd Font;
+    font-size: 18px;
+}
+
+.battery
+{
+    color: #a6da95;
+    font-family: JetBrainsMono Nerd Font;
+    font-size: 18px;
+}
+
+.todo
+{
+    color: #eed49f;
+    font-family: JetBrainsMono Nerd Font;
+    font-size: 18px;
 }

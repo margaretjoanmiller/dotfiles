@@ -56,7 +56,6 @@ setxkbmap -option compose:ralt
 #pgrep -x mpd > /dev/null || mpd &
 #pgrep -x wylt > /dev/null || wylt &
 
-pgrep -x dunst > /dev/null || dunst &
 #pgrep -x nextcloud > /dev/null || nextcloud &
 pgrep -x syncthing > /dev/null || syncthing serve --no-browser &
 kwalletd5 &

@@ -18,10 +18,10 @@ gib_workspace_yuck() {
 
     if wmctrl -l | grep --regexp '.*\s\+'"$id"'\s\+.*' >/dev/null; then
       button_class="occupied"
-      button_name=""
+      button_name=""
     else
       button_class="empty"
-      button_name=""
+      button_name=""
     fi
     buffered+="(button :class \"$button_class $active_class\"  :onclick \"wmctrl -s $id\" \"$button_name\")"
       echo -n "$buffered"

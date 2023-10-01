@@ -112,14 +112,19 @@
             (children :nth 0))))
 
 (defwidget batterywidget []
-    (hoverwidget
-        :class "battery"
-        :hover-var "batterywidget-hover"
-        :hover-cond batterywidget-hover
-        (label :text "${batterystr}")
-        (label
-         :style "padding-left: 5px;"
-         :text "${batterystatus}")))
+    (label
+    :class "battery"
+    :text "${batterystr}"))
+
+(defwidget todowidget []
+    (label
+    :class "todo"
+    :text " ${todostr}"))
+
+(defwidget weatherwidget []
+    (label
+     :class "weather"
+     :text "${weather}"))
 
 (defwidget power-time-cpu-mem-music []
     (box :class "time-cpu-mem"
@@ -127,6 +132,9 @@
          :valign "center"
          :space-evenly "false"
          :orientation "h"
+         (todowidget)
+         (sep)
+         (weatherwidget)
          (sep)
          (cpu-and-mem)
          (sep)
@@ -146,20 +154,7 @@
                 :orientation "h"
                 )
          (sep)
-         (batterywidget)
-         (sep)
-          (power)))
-
-(defwidget power []
-     (box :orientation "h"
-          :halign "end"
-          :valign "center"
-          :space-evenly "false"
-          ;; (button :onclick "/home/maedayscout/.config/eww/scripts/pop-power"
-          (button :onclick "lxqt-leave"
-                  :class "power-icon"
-                  :tooltip "power off"
-                  "⏻")))
+         (batterywidget)))
 
 (defwidget lock-power-restart []
      (box :orientation "v"
@@ -208,7 +203,7 @@
           (box :orientation "h"
                :space-evenly true
                (button :class "launcher-btn"
-                       :onclick "spotify & disown"
+                       :onclick "discord & disown"
                        :tooltip "discord"
                        "󰙯")
                (button :class "launcher-btn"
