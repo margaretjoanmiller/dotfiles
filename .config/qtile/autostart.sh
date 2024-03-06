@@ -1,7 +1,7 @@
 #!/bin/sh
 
-dbus-update-activation-environment DISPLAY XAUTHORITY WAYLAND_DISPLAY
-swaync &
+gentoo-pipewire-launcher &
+dunst &
 nextcloud &
-wpaperd
-kanshi &
+kwalletd5 &
+picom &

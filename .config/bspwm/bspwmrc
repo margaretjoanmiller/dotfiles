@@ -23,7 +23,7 @@ bspc config automatic_scheme spiral
 
 bspc rule -a "*Firefox" desktop='^1'
 
-eww open bar
+polybar &
 
 # Set the border colors.
 bspc config normal_border_color "#f5bde6"

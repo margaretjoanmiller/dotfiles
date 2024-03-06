@@ -1,5 +1,5 @@
 configuration{
-    modi: "drun,run,calc,emoji,ssh";
+    modi: "drun,run,ssh";
     font: "JetBrainsMono Nerd Font 20";
     icon-theme: "Papirus-Dark";
     show-icons: true;

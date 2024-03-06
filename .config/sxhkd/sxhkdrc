@@ -27,7 +27,7 @@ XF86AudioPlay
 
 # terminal emulator
 super + Return
-	kitty
+	wezterm
 
 # program launcher
 super + r
