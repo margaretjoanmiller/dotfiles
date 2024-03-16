@@ -1,0 +1,49 @@
+;; -*- mode: Lisp -*-
+;; Stumpwm configuration file
+
+(defparameter confpath "~/.config/stumpwm")
+
+(let ((quicklisp-init (merge-pathnames "quicklisp/setup.lisp"
+                                       (user-homedir-pathname))))
+  (when (probe-file quicklisp-init)
+    (load quicklisp-init)))
+
+(ql:quickload "cl-fad")  ; Used for fuzzy
+
+(init-load-path confpath)
+(add-to-load-path "~/.config/stumpwm")
+(set-prefix-key (kbd "s-d"))
+(setf *mouse-focus-policy* :click)
+
+;;; Creating 10 initial groups
+;; Change name of the first group to 1
+(setf (group-name (car (screen-groups (current-screen)))) "1")
+
+;; Create the rest
+(loop for n from 2 to 10
+      do (gnewbg (format nil "~A" n)))
+
+;;; Loading confs
+(defun loadconf (&rest filenames)
+  "Loads file from the init directory"
+  (loop for f in filenames
+       do (load (concatenate 'string confpath "/" f))))
+
+;; These files contain only definitions
+(loadconf "internal/meta.lisp"     ; Macro and function defs used config-wide
+          "internal/remap.lisp"    ; Program kbd remaps
+          "internal/keymaps.lisp"  ; Additional keymaps
+          "internal/media.lisp"    ; Media controlss (audio & brightness)
+          "internal/modeline.lisp" ; Modeline stuff
+          "internal/fuzzy.lisp"    ; File/diectory based utilites
+          "internal/books.lisp"    ; Opening books in zathura using fuzzy
+          "internal/prj.lisp"      ; Opening project directory using fuzzy
+          "internal/nonascii.lisp" ; Used for inserting non-standard characters (eg. letters macrons)
+          "internal/visual.lisp"   ; Visual stuff
+          )
+
+
+;; These files run code
+(loadconf "autorun.lisp"       ; Things ran at init
+          "keybindings.lisp"   ; Things ran at keypresses
+          )

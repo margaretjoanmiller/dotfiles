@@ -39,6 +39,7 @@ fi
 
 # UTF8
 setxkbmap -option compose:ralt
+setxkbmap -option ctrl:swapcaps
 
 # Get fonts all setup
 #xset +fp "$HOME/.fonts"
@@ -56,9 +57,8 @@ setxkbmap -option compose:ralt
 #pgrep -x mpd > /dev/null || mpd &
 #pgrep -x wylt > /dev/null || wylt &
 
-#pgrep -x nextcloud > /dev/null || nextcloud &
 pgrep -x syncthing > /dev/null || syncthing serve --no-browser &
-#kwalletd5 &
+pgrep -x nextcloud > /dev/null || nextcloud &
 
 #echo WOBSOCK="$XDG_RUNTIME_DIR/wob.sock"
 #rm -f "$WOBSOCK" && mkfifo "$WOBSOCK" && tail -f "$WOBSOCK" | wob &
@@ -67,4 +67,4 @@ pgrep -x syncthing > /dev/null || syncthing serve --no-browser &
 #eww close bar || eww open bar &
 
 # Finally launch emacs.
-exec awesome
+exec stumpwm
