@@ -1,11 +1,13 @@
 (loadconf "internal/modules.lisp")
 
 (remap/init)
-(modeline/init)
 (nonascii/init)
 (visual/init)
+(modeline/init)
 
 (mapc #'run-shell-command
       '("picom"
-        "wal -R"
+        "kwalletd5"
+        "lxqt-powermanagement"
+        "nextcloud"
         ))

@@ -1,8 +1,10 @@
+(load-module "pamixer")
+
 (define-mult-keys *top-map*
-    '(("XF86AudioRaiseVolume" . "vol/up")
-      ("XF86AudioLowerVolume" . "vol/down")
-      ("XF86AudioMute"        . "vol/mute")
-      ("XF86AudioMicMute"     . "vol/mic-mute")
+    '(("XF86AudioRaiseVolume" . "pamixer-volume-up")
+      ("XF86AudioLowerVolume" . "pamixer-volume-down")
+      ("XF86AudioMute"        . "pamixer-toggle-mute")
+      ("XF86AudioMicMute"     . "pamixer-source-toggle-mute")
 
       ("XF86MonBrightnessUp"   . "backlight/up")
       ("XF86MonBrightnessDown" . "backlight/down")))

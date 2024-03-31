@@ -1,0 +1,7 @@
+import = [
+  "~/.config/alacritty/catppuccin-macchiato.toml"
+]
+
+[font]
+normal = { family = "cherry" }
+size = 12

@@ -12,8 +12,12 @@
 
 (init-load-path confpath)
 (add-to-load-path "~/.config/stumpwm")
+(set-module-dir "~/.stumpwm.d/modules")
+
 (set-prefix-key (kbd "s-d"))
 (setf *mouse-focus-policy* :click)
+
+
 
 ;;; Creating 10 initial groups
 ;; Change name of the first group to 1
@@ -47,3 +51,6 @@
 (loadconf "autorun.lisp"       ; Things ran at init
           "keybindings.lisp"   ; Things ran at keypresses
           )
+
+(ql:quickload :slynk)
+(slynk:create-server :dont-close t)

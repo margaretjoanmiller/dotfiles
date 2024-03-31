@@ -22,8 +22,8 @@
 (defmacro define-backlight (name  action)
   "Creates ``xbacklight ...'' commands"
   `(defcommand ,name () ((:string))
-    (run-shell-command (strcon "xbacklight " ,action))))
+    (run-shell-command (strcon "brightnessctl " ,action))))
 
-(define-backlight backlight/up "+5")
-(define-backlight backlight/down "-5")
+(define-backlight backlight/up "s +10")
+(define-backlight backlight/down "s 10-")
 ;;; END of Backlight

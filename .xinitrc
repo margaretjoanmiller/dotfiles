@@ -58,7 +58,7 @@ setxkbmap -option ctrl:swapcaps
 #pgrep -x wylt > /dev/null || wylt &
 
 pgrep -x syncthing > /dev/null || syncthing serve --no-browser &
-pgrep -x nextcloud > /dev/null || nextcloud &
+#pgrep -x nextcloud > /dev/null || nextcloud &
 
 #echo WOBSOCK="$XDG_RUNTIME_DIR/wob.sock"
 #rm -f "$WOBSOCK" && mkfifo "$WOBSOCK" && tail -f "$WOBSOCK" | wob &

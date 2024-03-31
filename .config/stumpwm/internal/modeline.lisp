@@ -4,35 +4,40 @@
 in mode line. Takes the same arguments as SHELL-CMD-NEOL."
   `'(:eval (shell-cmd-neol ,cmd :prefix ,prefix :affix ,affix)))
 
+(ql:quickload "xembed")
+
+(load-module "battery-portable")
+(load-module "pamixer")
+(load-module "cpu")
+(load-module "mem")
+(load-module "stumptray")
+
 (defun modeline/init-bar ()
   ;; Colors
-  (load "~/.cache/wal/colors.lisp")
+  (load "~/.config/stumpwm/internal/catppuccin.lisp")
   (setf *mode-line-background-color* background)
   (setf *mode-line-border-color* background)
   (setf *mode-line-foreground-color* foreground)
-
   ;; Mode line's contents
   (setf *group-format* "%t")
-  (setf *screen-mode-line-format*
-        (list "| "
-              "%g"
-              " | "
-              (modeline/shell-cmd "date +'%H:%M | %a %d'")
-              " | "
-              (modeline/shell-cmd "cat /sys/class/power_supply/BAT0/capacity"
-                                  :prefix "b:"
-                                  :affix "%")
-              " | "
-              (modeline/shell-cmd "amixer get Master | grep 'Front Left' | grep -o '[0-9]*%'"
-                                  :prefix "a:")
-              " | "
-              (modeline/shell-cmd "mpc current -f '%artist% - %title%'")))
 
+  (setf *time-modeline-string* "%H:%M | %a %d")
+
+  (setf *screen-mode-line-format*
+        (list
+         " %g | "
+         " %w"
+         ;" ^[^B^7*%h^]"
+         " ^>| " ;align right
+         " %d |" ;date
+         " %B "))
   ;; Refresh constantly
   (setf *mode-line-timeout* 1)
 
   ;; Start mode line
-  (mode-line))
+  (mode-line)
+
+  (stumptray::stumptray))
 ;;; END of Bar's content
 
 
