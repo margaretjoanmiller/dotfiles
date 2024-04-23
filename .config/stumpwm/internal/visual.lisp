@@ -13,8 +13,8 @@
   ;; Doesn't change the color at start (??) TODO
   (set-float-focus-color color6)
   (set-float-unfocus-color background)
-  (setf *normal-border-width*       1
-        *float-window-border*       1
+  (setf *normal-border-width*       3
+        *float-window-border*       3
         *float-window-title-height* 15
         *window-border-style*       :none
         *window-format*             "%n:%t"))

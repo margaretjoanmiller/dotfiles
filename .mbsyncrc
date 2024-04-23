@@ -2,7 +2,7 @@ IMAPStore posteo-remote
 Host posteo.de
 Port 993
 User maeborow@posteo.net
-PassCmd "gpg -d /home/maedayscout/.mail-pass.gpg"
+PassCmd "keepassxc-cli show -s ~/Nextcloud/Passwords.kdbx posteo.de | grep Password | awk '{print $2}'"
 SSLType IMAPS
 
 MaildirStore posteo-local

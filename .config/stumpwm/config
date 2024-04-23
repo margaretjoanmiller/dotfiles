@@ -15,9 +15,6 @@
 (set-module-dir "~/.stumpwm.d/modules")
 
 (set-prefix-key (kbd "s-d"))
-(setf *mouse-focus-policy* :click)
-
-
 
 ;;; Creating 10 initial groups
 ;; Change name of the first group to 1
@@ -44,6 +41,7 @@
           "internal/prj.lisp"      ; Opening project directory using fuzzy
           "internal/nonascii.lisp" ; Used for inserting non-standard characters (eg. letters macrons)
           "internal/visual.lisp"   ; Visual stuff
+          "internal/quit.lisp"
           )
 
 
@@ -52,5 +50,33 @@
           "keybindings.lisp"   ; Things ran at keypresses
           )
 
+;; modules
+
+(load-module "cycle-mru")
+(define-key *top-map* (kbd "M-Tab") "cycle-mru")
+
+(ql:quickload :stumpwm-prescient)
+(setf *input-refine-candidates-fn* 'stumpwm-prescient:refine-input)
+
+;; misc config 
+(stumpwm:add-hook stumpwm:*destroy-window-hook*
+                  #'(lambda (win) (stumpwm:repack-window-numbers)))
+
+(setf *mouse-focus-policy* :sloppy)
+
+(setf *message-window-gravity* :center)
+(setf *input-window-gravity* :center)
+(setf *message-window-padding* 10)
+(set-msg-border-width 5)
+(setf *input-window-padding* 10)
+
+
+;; repl
 (ql:quickload :slynk)
 (slynk:create-server :dont-close t)
+
+
+(defcommand sly-stop-server () ()
+            "Stop current slynk server for sly."
+            (sb-thread:make-thread (lambda () (slynk:stop-server 4005))))
+

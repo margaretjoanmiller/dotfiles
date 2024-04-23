@@ -21,15 +21,16 @@ in mode line. Takes the same arguments as SHELL-CMD-NEOL."
   ;; Mode line's contents
   (setf *group-format* "%t")
 
-  (setf *time-modeline-string* "%H:%M | %a %d")
+  (setf *time-modeline-string* "%H:%M | %a, %b %d")
 
   (setf *screen-mode-line-format*
         (list
          " %g | "
          " %w"
-         ;" ^[^B^7*%h^]"
-         " ^>| " ;align right
-         " %d |" ;date
+                                        ;" ^[^B^7*%h^]"
+         " ^> | " ;align right
+         " %P | "
+         " %d | " ;date
          " %B "))
   ;; Refresh constantly
   (setf *mode-line-timeout* 1)
