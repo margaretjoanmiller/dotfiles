@@ -2,7 +2,8 @@ import { Menu, ArrowToggleButton } from "../ToggleButton"
 import icons from "lib/icons.js"
 import { dependencies, sh } from "lib/utils"
 import options from "options"
-const { wifi } = await Service.import("network")
+const { wifi, vpn } = await Service.import("network")
+
 
 export const NetworkToggle = () => ArrowToggleButton({
     name: "network",
