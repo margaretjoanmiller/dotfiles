@@ -95,12 +95,12 @@ const options = mkOptions(OPTIONS, {
             },
             label: {
                 colored: opt(false),
-                label: opt(" Applications"),
+                label: opt(""),
             },
             action: opt(() => App.toggleWindow("launcher")),
         },
         date: {
-            format: opt("%H:%M - %A %e."),
+            format: opt("%H:%M - %a, %b %d"),
             action: opt(() => App.toggleWindow("datemenu")),
         },
         battery: {
@@ -124,7 +124,6 @@ const options = mkOptions(OPTIONS, {
         },
         systray: {
             ignore: opt([
-                "KDE Connect Indicator",
                 "spotify-client",
             ]),
         },
@@ -145,7 +144,7 @@ const options = mkOptions(OPTIONS, {
         width: opt(0),
         margin: opt(80),
         nix: {
-            pkgs: opt("nixpkgs/nixos-unstable"),
+            pkgs: opt("nixpkgs/nixos-23.11"),
             max: opt(8),
         },
         sh: {
@@ -174,10 +173,10 @@ const options = mkOptions(OPTIONS, {
     },
 
     powermenu: {
-        sleep: opt("systemctl suspend"),
-        reboot: opt("systemctl reboot"),
+        sleep: opt("loginctl sleep"),
+        reboot: opt("loginctl reboot"),
         logout: opt("pkill Hyprland"),
-        shutdown: opt("shutdown now"),
+        shutdown: opt("loginctl poweroff"),
         layout: opt<"line" | "box">("line"),
         labels: opt(true),
     },

@@ -1,0 +1,86 @@
+[global]
+monitor = 0
+follow = mouse
+width = 320
+height = 320
+origin = bottom-center
+offset = 15x15
+scale = 0
+notification_limit = 0
+progress_bar = true
+progress_bar_frame_width = 2
+indicate_hidden = yes
+transparency = 0
+separator_height = 2
+padding = 10
+horizontal_padding = 10
+text_icon_padding = 0
+frame_width = 3
+gap_size = 0
+sort = yes
+idle_threshold = 120
+font = Source Sans Pro 10
+line_height = 0
+markup = full
+format = "<b>%s</b>\n%b"
+# format = "<b>%a</b>\n%s"
+alignment = center
+align = center
+vertical_alignment = top
+show_age_threshold = 60
+ellipsize = middle
+ignore_newline = no
+stack_duplicates = true
+hide_duplicate_count = false
+show_indicators = no
+icon_position = left
+min_icon_size = 30
+max_icon_size = 40
+sticky_history = yes
+history_length = 20
+always_run_script = true
+corner_radius = 14
+ignore_dbusclose = false
+force_xinerama = false
+mouse_left_click = close_current
+mouse_middle_click = do_action, close_current
+mouse_right_click = close_all
+font = "Hack Nerd Font 11"
+
+progress_bar_corner_radius = 7
+
+frame_color = "{{colors.primary.default.hex}}"
+highlight = "{{colors.primary.default.hex}}"
+separator_color = "{{colors.outline.default.hex}}"
+
+gaps = true
+gap_size = 10
+
+[progress]
+appname = "progress"
+background = "{{colors.surface_container_highest.default.hex}}"
+foreground = "{{colors.on_surface_variant.default.hex}}"
+frame_color = "{{colors.surface_container_highest.default.hex}}"
+alignment = center
+hide_text = true
+icon_position = top
+
+[Screenshot]
+appname = "Screenshot"
+background = "{{colors.surface_container_highest.default.hex}}"
+foreground = "{{colors.on_surface_variant.default.hex}}"
+frame_color = "{{colors.surface_container_highest.default.hex}}"
+alignment = center
+icon_position = top
+
+[urgency_normal]
+background = "{{colors.primary.default.hex}}"
+foreground = "{{colors.on_primary.default.hex}}"
+timeout = 10
+
+[urgency_critical]
+background = "{{colors.error.default.hex}}"
+foreground = "{{colors.on_error.default.hex}}"
+frame_color = "{{colors.error.default.hex}}"
+timeout = 0
+default_icon = /usr/share/icons/Paper/16x16/status/dialog-warning.png
