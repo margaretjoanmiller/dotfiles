@@ -173,10 +173,10 @@ const options = mkOptions(OPTIONS, {
     },
 
     powermenu: {
-        sleep: opt("loginctl sleep"),
-        reboot: opt("loginctl reboot"),
+        sleep: opt("systemctl sleep"),
+        reboot: opt("systemctl reboot"),
         logout: opt("pkill Hyprland"),
-        shutdown: opt("loginctl poweroff"),
+        shutdown: opt("systemctl poweroff"),
         layout: opt<"line" | "box">("line"),
         labels: opt(true),
     },
