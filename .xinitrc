@@ -67,4 +67,4 @@ pgrep -x syncthing > /dev/null || syncthing serve --no-browser &
 #eww close bar || eww open bar &
 
 # Finally launch emacs.
-exec stumpwm
+exec cinnamon-session

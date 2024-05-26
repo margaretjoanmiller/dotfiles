@@ -1,10 +1,9 @@
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
   "logo": {
-    "type": "raw",
-    "source": "~/.config/fastfetch/mae.sixel",
+    "type": "kitty",
+    "source": "~/.config/fastfetch/mae.png",
     "width": 20,
-    "height": 20
   },
   "display": {
     "separator": "   🏳️‍⚧️  "
