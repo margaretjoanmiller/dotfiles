@@ -3,7 +3,7 @@ from lib.themes import palette
 
 # Qtile
 from libqtile import bar, layout, widget
-from libqtile.command import lazy
+from libqtile.lazy import lazy
 from libqtile.config import DropDown, EzClick, EzKey, Group, Match, ScratchPad
 
 groups = [

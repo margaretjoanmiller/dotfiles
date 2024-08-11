@@ -1,13 +1,14 @@
 import os
 
-from libqtile.command import lazy
+from libqtile.lazy import lazy
 from libqtile.config import EzClick, EzDrag, EzKey
 
 HOME = os.path.expanduser("~")
 
 # Default applications
-myTerm = "foot"
-myBrowser = "firefox-bin"
+myTerm = "wezterm"
+myBrowser = "librewolf"
+myEditor = "emacsclient -ca ''"
 
 EzKey.modifier_keys = {
     "M": "mod4",
@@ -76,7 +77,8 @@ rofi_spawns = [
 
 application_spawns = [
     EzKey("M-<Return>", lazy.spawn(myTerm)),
-    EzKey("M-A-f", lazy.spawn(myBrowser))
+    EzKey("M-A-f", lazy.spawn(myBrowser)),
+    EzKey("M-E", lazy.spawn(myEditor))
 ]
 
 audioctl = [

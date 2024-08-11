@@ -8,19 +8,19 @@ import subprocess
 
 # Qtile imports:
 from libqtile import qtile, hook
-from libqtile.backend.wayland import InputConfig
+# from libqtile.backend.wayland import InputConfig
 
-wl_input_rules = {
-    "type:touchpad": InputConfig(
-        drag=True,
-        dwt=False,
-        natural_scroll=True,
-        pointer_accel=0.3,
-        click_method="clickfinger",
-        tap=True,
-        tap_button_Map="lrm",
-    )
-}
+# wl_input_rules = {
+#     "type:touchpad": InputConfig(
+#         drag=True,
+#         dwt=False,
+#         natural_scroll=True,
+#         pointer_accel=0.3,
+#         click_method="clickfinger",
+#         tap=True,
+#         tap_button_Map="lrm",
+#     )
+# }
 
 
 auto_fullscreen = True

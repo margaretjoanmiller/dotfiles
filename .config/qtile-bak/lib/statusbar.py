@@ -9,8 +9,8 @@ from libqtile.config import Screen
 from libqtile.lazy import lazy
 
 fontinfo = dict(
-    font="FiraCode Nerd Font Med",
-    fontsize=12,
+    font="FiraCode Nerd Font",
+    fontsize=14,
     padding=4,
 )
 
@@ -76,11 +76,11 @@ logo = [
     widget.TextBox,
     {
         "font": fontinfo["font"],
-        "background": palette[8],
+        "background": palette[7],
         "foreground": palette[1],
         "mouse_callbacks": {"Button1": lazy.spawn(ROFI)},
         "padding": -1.0,
-        "text": "  ",
+        "text": "  ",
     },
 ]
 
@@ -177,6 +177,7 @@ def widgetlist():
         groupbox,
         layout,
         windowname,
+        systray,
         mpris,
         volume,
         wlan,

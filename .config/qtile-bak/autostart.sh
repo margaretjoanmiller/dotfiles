@@ -5,3 +5,4 @@ dunst &
 nextcloud &
 kwalletd5 &
 picom &
+lxqt-notificationd &
