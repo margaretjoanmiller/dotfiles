@@ -1,21 +1,69 @@
-IMAPStore posteo-remote
-Host posteo.de
-Port 993
-User maeborow@posteo.net
-PassCmd "keepassxc-cli show -s ~/Nextcloud/Passwords.kdbx posteo.de | grep Password | awk '{print $2}'"
-SSLType IMAPS
+IMAPAccount protonmail
+Host 127.0.0.1
+Port 1143
+User mmiller@wanderingwires.net
+#Here you enter a command to retrieve your password
+PassCmd "cat ~/.mail-pass"
+SSLType STARTTLS
+#SSLVersions SSLv3
+#SSLVersions SSLv3
+#CertificateFile /etc/ssl/certs/ca-bundle.crt
+CertificateFile ~/.certs/cert.pem
 
-MaildirStore posteo-local
-Subfolders Verbatim
-Path ~/.local/share/email/posteo/
-INBOX ~/.local/share/email/posteo/INBOX
-Flatten .
+IMAPStore pm-remote
+Account protonmail
 
-Channel posteo
-Far :posteo-remote:
-Near :posteo-local:
-Patterns INBOX Drafts Sent Trash Archive
-SyncState *
+MaildirStore pm-local
+Path ~/.mail/
+Inbox ~/.mail/INBOX/
+
+Channel pm-inbox
+Far :pm-remote:
+Near :pm-local:
+Patterns "INBOX"
 Create Both
 Expunge Both
-MaxMessages 0
+SyncState *
+
+Channel pm-sent
+Far :pm-remote:"Sent"
+Near :pm-local:"Sent"
+Create Both
+Expunge Both
+SyncState *
+
+Channel pm-trash
+Far :pm-remote:"Trash"
+Near :pm-local:"Trash"
+Create Both
+Expunge Both
+SyncState *
+
+Channel pm-spam
+Far :pm-remote:"Spam"
+Near :pm-local:"Spam"
+Create Both
+Expunge Both
+SyncState *
+
+Channel pm-spam
+Far :pm-remote:"Drafts"
+Near :pm-local:"Drafts"
+Create Both
+Expunge Both
+SyncState *
+
+
+Channel pm-debian
+Far :pm-remote:"Folders/Debian"
+Near :pm-local:"Debian"
+Create Both
+Expunge Both
+SyncState *
+
+Group protonmail
+Channel pm-inbox
+Channel pm-sent
+Channel pm-trash
+Channel pm-spam
+

@@ -57,7 +57,6 @@ setxkbmap -option ctrl:swapcaps
 #pgrep -x mpd > /dev/null || mpd &
 #pgrep -x wylt > /dev/null || wylt &
 
-pgrep -x syncthing > /dev/null || syncthing serve --no-browser &
 #pgrep -x nextcloud > /dev/null || nextcloud &
 
 #echo WOBSOCK="$XDG_RUNTIME_DIR/wob.sock"
@@ -67,4 +66,4 @@ pgrep -x syncthing > /dev/null || syncthing serve --no-browser &
 #eww close bar || eww open bar &
 
 # Finally launch emacs.
-exec cinnamon-session
+exec awesome
