@@ -9,11 +9,11 @@
 (load-module "ttf-fonts")
 
 ;; next thing is important (nothing else has worked for me)
-(clx-truetype:cache-font-file "/home/maedayscout/.fonts/JetBrainsMonoNerdFontMono-Regular.ttf")
+(clx-truetype:cache-font-file "/home/robotfoxdeer/.local/share/fonts/LilexNerdFont-Regular.ttf")
 
 (set-font
  (make-instance 'xft:font
-		            :family "JetBrainsMonoNL NF"
+		            :family "Lilex Nerd Font"
                 :subfamily "Regular"
-                :size 12
+                :size 14
                 :antialias t))

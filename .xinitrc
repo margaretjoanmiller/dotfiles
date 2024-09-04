@@ -66,4 +66,4 @@ setxkbmap -option ctrl:swapcaps
 #eww close bar || eww open bar &
 
 # Finally launch emacs.
-exec awesome
+exec stumpwm
