@@ -14,8 +14,8 @@ sysresources=/etc/X11/xinit/.Xresources
 sysmodmap=/etc/X11/xinit/.Xmodmap
 
 # set wallpaper and colorscheme
-randwall="$(find ~/wallpapers -regextype posix-egrep -regex ".*\.(jpg|png|gif)$" | shuf | head -n1)"
-hsetroot -cover "$randwall"
+#randwall="$(find ~/wallpapers -regextype posix-egrep -regex ".*\.(jpg|png|gif)$" | shuf | head -n1)"
+#hsetroot -cover "$randwall"
 
 # merge in defaults and keymaps
 
@@ -66,4 +66,4 @@ setxkbmap -option ctrl:swapcaps
 #eww close bar || eww open bar &
 
 # Finally launch emacs.
-exec stumpwm
+exec awesome
