@@ -1,69 +1,75 @@
-IMAPAccount protonmail
-Host 127.0.0.1
-Port 1143
-User mmiller@wanderingwires.net
+IMAPAccount disroot
+Host disroot.org
+Port 993
+User 0x4d6165@disroot.org
 #Here you enter a command to retrieve your password
 PassCmd "cat ~/.mail-pass"
-SSLType STARTTLS
-#SSLVersions SSLv3
-#SSLVersions SSLv3
-#CertificateFile /etc/ssl/certs/ca-bundle.crt
-CertificateFile ~/.certs/cert.pem
+SSLType IMAPS 
 
-IMAPStore pm-remote
-Account protonmail
+IMAPStore droot-remote
+Account disroot
 
-MaildirStore pm-local
+MaildirStore droot-local
 Path ~/.mail/
 Inbox ~/.mail/INBOX/
 
-Channel pm-inbox
-Far :pm-remote:
-Near :pm-local:
+Channel droot-inbox
+Far :droot-remote:
+Near :droot-local:
 Patterns "INBOX"
 Create Both
 Expunge Both
 SyncState *
 
-Channel pm-sent
-Far :pm-remote:"Sent"
-Near :pm-local:"Sent"
+Channel droot-sent
+Far :droot-remote:"Sent"
+Near :droot-local:"Sent"
 Create Both
 Expunge Both
 SyncState *
 
-Channel pm-trash
-Far :pm-remote:"Trash"
-Near :pm-local:"Trash"
+Channel droot-trash
+Far :droot-remote:"Trash"
+Near :droot-local:"Trash"
 Create Both
 Expunge Both
 SyncState *
 
-Channel pm-spam
-Far :pm-remote:"Spam"
-Near :pm-local:"Spam"
+Channel droot-junk
+Far :droot-remote:"Junk"
+Near :droot-local:"Junk"
 Create Both
 Expunge Both
 SyncState *
 
-Channel pm-spam
-Far :pm-remote:"Drafts"
-Near :pm-local:"Drafts"
+Channel droot-drafts
+Far :droot-remote:"Drafts"
+Near :droot-local:"Drafts"
 Create Both
 Expunge Both
 SyncState *
 
 
-Channel pm-debian
-Far :pm-remote:"Folders/Debian"
-Near :pm-local:"Debian"
+Channel droot-debian
+Far :droot-remote:"Debian"
+Near :droot-local:"Debian"
 Create Both
 Expunge Both
 SyncState *
 
-Group protonmail
-Channel pm-inbox
-Channel pm-sent
-Channel pm-trash
-Channel pm-spam
+Channel droot-arch
+Far :droot-remote:"Arch"
+Near :droot-local:"Arch"
+Create Both
+Expunge Both
+SyncState *
+
+Group disroot
+Channel droot-inbox
+Channel droot-debian
+Channel droot-arch
+Channel droot-sent
+Channel droot-trash
+Channel droot-junk
+Channel droot-drafts
 

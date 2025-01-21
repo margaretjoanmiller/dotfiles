@@ -1,5 +1,5 @@
 set -Ux DOTNET_CLI_TELEMETRY_OPTOUT 1
-set -Ux EDITOR nvim
+set -Ux EDITOR hx
 
 fish_add_path -u ~/.bun/bin
 fish_add_path -u ~/.local/share/pnpm
