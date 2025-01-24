@@ -1,1 +1,0 @@
-source "/home/robotfoxdeer/.deno/env.fish"
