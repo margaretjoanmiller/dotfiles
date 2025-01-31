@@ -3,7 +3,12 @@
 " \ \ \'/   \ \ \  \ \ \-./\ \  \ \  __<   \ \ \____  
 "  \ \__|    \ \_\  \ \_\ \ \_\  \ \_\ \_\  \ \_____\ 
 "   \/_/      \/_/   \/_/  \/_/   \/_/ /_/   \/_____/ 
-                                                    
+
+if exists('g:vscode')
+    " VSCode extension
+    cmdheight = 1
+else
+    " ordinary Neovim
 call plug#begin()
 
 Plug 'tpope/vim-sensible'
@@ -181,3 +186,5 @@ let g:startify_custom_header = [
             \ '       \/__/     \/__/          \/__/     \/__/            ', 
             \ ]
 
+endif
+                                                    

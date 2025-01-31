@@ -3,7 +3,7 @@ Host disroot.org
 Port 993
 User 0x4d6165@disroot.org
 #Here you enter a command to retrieve your password
-PassCmd "cat ~/.mail-pass"
+PassCmd "gpg -d ~/.mail-pass.asc"
 SSLType IMAPS 
 
 IMAPStore droot-remote

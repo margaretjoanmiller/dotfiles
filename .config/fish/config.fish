@@ -1,8 +1,10 @@
 set -Ux DOTNET_CLI_TELEMETRY_OPTOUT 1
-set -Ux EDITOR helix
+set -Ux EDITOR hx
 
-fish_add_path -u ~/.bun/bin
-fish_add_path -u ~/.local/share/pnpm
+set -Ux PNPM_HOME ~/.local/share/pnpm
+
+fish_add_path -U ~/.bun/bin
+fish_add_path -U ~/.local/share/pnpm
 fish_add_path -U ~/.local/bin
 fish_add_path -U ~/.elan/bin
 fish_add_path -U ~/.cargo/bin
