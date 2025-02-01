@@ -1,5 +1,7 @@
 set -Ux DOTNET_CLI_TELEMETRY_OPTOUT 1
-set -Ux EDITOR hx
+set -Ux EDITOR nvim
+
+set -Ux MANPAGER "sh -c 'sed -u -e \"s/\\x1B\[[0-9;]*m//g; s/.\\x08//g\" | bat -p -lman'"
 
 set -Ux PNPM_HOME ~/.local/share/pnpm
 
