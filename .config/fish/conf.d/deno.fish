@@ -1,1 +1,0 @@
-source "/home/x4d6165/.deno/env.fish"

@@ -1,5 +1,5 @@
 set -Ux DOTNET_CLI_TELEMETRY_OPTOUT 1
-set -Ux EDITOR nvim
+set -xg EDITOR nvim
 
 set -Ux MANPAGER "sh -c 'sed -u -e \"s/\\x1B\[[0-9;]*m//g; s/.\\x08//g\" | bat -p -lman'"
 
@@ -15,6 +15,7 @@ fish_add_path -U ~/.deno/bin
 
 alias vim="nvim"
 alias vi="nvim"
+alias kubectl="kubecolor"
 
 if status is-interactive
     # Commands to run in interactive sessions can go here
