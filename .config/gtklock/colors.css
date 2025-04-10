@@ -1,1 +1,6 @@
-/nix/store/14bgvlapa7nxywdr9n1s0a424r32b8kb-home-manager-files/.config/gtklock/colors.css
+@define-color surface #24273a;
+@define-color surfaceVariant #363a4f;
+@define-color primary #c6a0f6;
+@define-color shadow #1e2030;
+
+@define-color error #ed8796;
