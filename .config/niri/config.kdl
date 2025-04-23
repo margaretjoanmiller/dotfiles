@@ -344,7 +344,8 @@ binds {
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Mod+T { spawn "kitty"; }
-    Mod+D { spawn "fuzzel"; }
+    Mod+D { spawn "ignis" "open" "ignis_LAUNCHER"; }
+    Mod+Shift+D { spawn "fuzzel"; }
     Super+Alt+L { spawn "gtklock"; }
 
     Mod+E { spawn "emacsclient" "-c"; }
