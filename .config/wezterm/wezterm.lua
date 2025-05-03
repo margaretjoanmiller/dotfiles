@@ -7,10 +7,6 @@
 
 local wezterm = require("wezterm")
 
-local function font_with_fallback(name, params)
-	local names = { name, "Apple Color Emoji", "azuki_font" }
-	return wezterm.font_with_fallback(names, params)
-end
 
 local font_name = "CaskaydiaCove Nerd Font Mono"
 
@@ -19,24 +15,19 @@ return {
 	front_end = "OpenGL",
 
 	-- Font config
-	font = font_with_fallback(font_name),
-	font_rules = {
-		{
-			italic = true,
-			font = font_with_fallback(font_name, { italic = true }),
-		},
-		{
-			italic = true,
-			intensity = "Bold",
-			font = font_with_fallback(font_name, { italic = true, bold = true }),
-		},
-		{
-			intensity = "Bold",
-			font = font_with_fallback(font_name, { bold = true }),
-		},
-	},
+	font = wezterm.font_with_fallback({
+    {
+      family = "CaskaydiaCove Nerd Font Mono"
+    },
+    {
+      family = 'Noto Color Emoji',
+      assume_emoji_presentation = true,
+      style = 'Normal',
+      weight = 'Regular',
+      stretch = 'Normal'
+  }}),
 	warn_about_missing_glyphs = false,
-	font_size = 11,
+	font_size = 13,
 	line_height = 1.0,
 
 	-- Cursor style
@@ -193,5 +184,4 @@ return {
 	inactive_pane_hsb = { saturation = 1.0, brightness = 1.0 },
 	window_background_opacity = 1.0,
 	window_close_confirmation = "NeverPrompt",
-	window_frame = { active_titlebar_bg = "#090909", font = font_with_fallback(font_name, { bold = true }) },
 }
