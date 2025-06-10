@@ -1,3 +1,4 @@
+spawn-at-startup "/usr/lib/polkit-kde-authentication-agent-1"
 spawn-at-startup "xwayland-satellite"
 spawn-at-startup "swww-daemon"
 
@@ -343,7 +344,7 @@ binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
-    Mod+T { spawn "kitty"; }
+    Mod+T { spawn "wezterm-gui" "start"; }
     Mod+D { spawn "fuzzel"; }
     Super+Alt+L { spawn "gtklock"; }
 

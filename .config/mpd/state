@@ -1,63 +1,14 @@
 sw_volume: 96
 audio_device_state:1:PipeWire Sound Server
 audio_device_state:1:mpdFIFO
-state: pause
-current: 14
-time: 25.800000
+state: stop
 random: 1
 repeat: 1
 single: 0
 consume: 0
 crossfade: 0
-mixrampdb: 0.000000
-mixrampdelay: -1.000000
+mixrampdb: 0
+mixrampdelay: -1
+lastloadedplaylist: 
 playlist_begin
-0:JAMIEvx/In Flux/01 Logo Ident.flac
-1:JAMIEvx/In Flux/02 Summertime Friends.flac
-2:JAMIEvx/In Flux/03 Korrent City Streets.flac
-3:JAMIEvx/In Flux/04 Symmetry in Rain.flac
-4:JAMIEvx/In Flux/05 Daybreak Runner (Redux).flac
-5:JAMIEvx/In Flux/06 The Korrent Connection.flac
-6:JAMIEvx/In Flux/07 Interlaced Interlude.flac
-7:JAMIEvx/In Flux/08 Beach Drive.flac
-8:JAMIEvx/In Flux/09 Emergence.flac
-9:JAMIEvx/In Flux/10 Pastel Skies.flac
-10:JAMIEvx/In Flux/11 City Run.flac
-11:JAMIEvx/In Flux/12 1.44MB Memories.flac
-12:JAMIEvx/In Flux/13 We Made It.flac
-13:KEYGEN CHURCH/░ ▒ ▓ █/01 Duhicebdo ed varicecag parvabiguf.flac
-14:KEYGEN CHURCH/░ ▒ ▓ █/02 Igparera fihi gexigug igpariug afc.flac
-15:KEYGEN CHURCH/░ ▒ ▓ █/03 E puro fobca dafluic eque pure.flac
-16:KEYGEN CHURCH/░ ▒ ▓ █/04 Ohfaquiug egidof, varicef odiug peric.flac
-17:KEYGEN CHURCH/░ ▒ ▓ █/05 Eliabe vicie ib odulif hehaguf e cargo bofcre fubc.flac
-18:KEYGEN CHURCH/░ ▒ ▓ █/06 Baqua irefdi, baqua edgireri, fad ibcalligara.flac
-19:KEYGEN CHURCH/░ ▒ ▓ █/07 Becureg axpallef furde. Cegab ufqua radurrac.flac
-20:KEYGEN CHURCH/░ ▒ ▓ █/08 Baqua ighallag farodaf progabarebc equilea dolugheg.flac
-21:KEYGEN CHURCH/░ ▒ ▓ █/09 Lax ubivarfe afc, quea iuhac befdi ac gori.flac
-22:KEYGEN CHURCH/Nel nome del codice/01 Se hai timore del vero.flac
-23:KEYGEN CHURCH/Nel nome del codice/02 La chiave del mio amor.flac
-24:KEYGEN CHURCH/Nel nome del codice/03 Sulla via della gloria.flac
-25:KEYGEN CHURCH/Nel nome del codice/04 Nel nome del codice.flac
-26:KEYGEN CHURCH/Nel nome del codice/05 Lode al disco sacro.flac
-27:KEYGEN CHURCH/Nel nome del codice/06 Il paradiso dell’anima.flac
-28:KEYGEN CHURCH/Nel nome del codice/07 La voce del destino.flac
-29:KEYGEN CHURCH/Nel nome del codice/08 Che sia vita o morte.flac
-30:KEYGEN CHURCH/Nel nome del codice/09 Sempre nel mio pensiero.flac
-31:MASTER BOOT RECORD/INTERNET PROTOCOL/01 FTP.flac
-32:MASTER BOOT RECORD/INTERNET PROTOCOL/02 IRC.flac
-33:MASTER BOOT RECORD/INTERNET PROTOCOL/03 TELNET.flac
-34:MASTER BOOT RECORD/INTERNET PROTOCOL/04 GOPHER.flac
-35:MASTER BOOT RECORD/INTERNET PROTOCOL/05 HTTP.flac
-36:MASTER BOOT RECORD/INTERNET PROTOCOL/06 POP3.flac
-37:MASTER BOOT RECORD/INTERNET PROTOCOL/07 SMTP.flac
-38:MASTER BOOT RECORD/PERSONAL COMPUTER/01 8086.flac
-39:MASTER BOOT RECORD/PERSONAL COMPUTER/02 80186.flac
-40:MASTER BOOT RECORD/PERSONAL COMPUTER/03 80286.flac
-41:MASTER BOOT RECORD/PERSONAL COMPUTER/04 80386.flac
-42:MASTER BOOT RECORD/PERSONAL COMPUTER/05 80386SX.flac
-43:MASTER BOOT RECORD/PERSONAL COMPUTER/06 80486.flac
-44:MASTER BOOT RECORD/PERSONAL COMPUTER/07 80486DX.flac
-45:MASTER BOOT RECORD/PERSONAL COMPUTER/08 80486SX.flac
-46:MASTER BOOT RECORD/PERSONAL COMPUTER/09 80586.flac
-47:MASTER BOOT RECORD/PERSONAL COMPUTER/10 80686.flac
 playlist_end

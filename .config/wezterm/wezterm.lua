@@ -6,26 +6,27 @@
 -- -------------------------------------------------------------------
 
 local wezterm = require("wezterm")
+local theme = wezterm.plugin.require("https://github.com/neapsix/wezterm").main
+local smart_splits = wezterm.plugin.require("https://github.com/mrjones2014/smart-splits.nvim")
+local config = wezterm.config_builder()
 
-
-local font_name = "CaskaydiaCove Nerd Font Mono"
-
-return {
+config = {
 	-- OpenGL for GPU acceleration, Software for CPU
 	front_end = "OpenGL",
 
 	-- Font config
 	font = wezterm.font_with_fallback({
-    {
-      family = "CaskaydiaCove Nerd Font Mono"
-    },
-    {
-      family = 'Noto Color Emoji',
-      assume_emoji_presentation = true,
-      style = 'Normal',
-      weight = 'Regular',
-      stretch = 'Normal'
-  }}),
+		{
+			family = "CaskaydiaCove Nerd Font Mono",
+		},
+		{
+			family = "Noto Color Emoji",
+			assume_emoji_presentation = true,
+			style = "Normal",
+			weight = "Regular",
+			stretch = "Normal",
+		},
+	}),
 	warn_about_missing_glyphs = false,
 	font_size = 13,
 	line_height = 1.0,
@@ -36,7 +37,7 @@ return {
 	-- X11
 	--enable_wayland = false,
 
-    default_prog = { "fish" },
+	default_prog = { "fish" },
 
 	-- Keybinds
 	disable_default_key_bindings = true,
@@ -139,31 +140,9 @@ return {
 
 	-- Aesthetic Night Colorscheme
 	bold_brightens_ansi_colors = true,
-	colors = {
-		foreground = "#edeff0",
-		background = "#0c0e0f",
-		cursor_bg = "#edeff0",
-		cursor_fg = "#edeff0",
-		cursor_border = "#232526",
-		selection_fg = "#0c0e0f",
-		selection_bg = "#edeff0",
-		scrollbar_thumb = "#edeff0",
-		split = "#090909",
-		ansi = { "#232526", "#df5b61", "#78b892", "#de8f78", "#6791c9", "#bc83e3", "#67afc1", "#e4e6e7" },
-		brights = { "#2c2e2f", "#e8646a", "#81c19b", "#e79881", "#709ad2", "#c58cec", "#70b8ca", "#f2f4f5" },
-		indexed = { [136] = "#edeff0" },
-		tab_bar = {
-			active_tab = {
-				bg_color = "#0c0e0f",
-				fg_color = "#edeff0",
-				italic = true,
-			},
-			inactive_tab = { bg_color = "#090909", fg_color = "#0c0e0f" },
-			inactive_tab_hover = { bg_color = "#151515", fg_color = "#090909" },
-			new_tab = { bg_color = "#151515", fg_color = "#090909" },
-			new_tab_hover = { bg_color = "#6791c9", fg_color = "#090909" },
-		},
-	},
+
+	colors = theme.colors(),
+	window_frame = theme.window_frame(),
 
 	-- Padding
 	window_padding = {
@@ -185,3 +164,27 @@ return {
 	window_background_opacity = 1.0,
 	window_close_confirmation = "NeverPrompt",
 }
+
+smart_splits.apply_to_config(config, {
+	-- the default config is here, if you'd like to use the default keys,
+	-- you can omit this configuration table parameter and just use
+	-- smart_splits.apply_to_config(config)
+
+	-- directional keys to use in order of: left, down, up, right
+	direction_keys = { "h", "j", "k", "l" },
+	-- if you want to use separate direction keys for move vs. resize, you
+	-- can also do this:
+	-- direction_keys = {
+	-- 	move = { "h", "j", "k", "l" },
+	-- 	resize = { "LeftArrow", "DownArrow", "UpArrow", "RightArrow" },
+	-- },
+	-- modifier keys to combine with direction_keys
+	modifiers = {
+		move = "CTRL", -- modifier to use for pane movement, e.g. CTRL+h to move left
+		resize = "META", -- modifier to use for pane resize, e.g. META+h to resize to the left
+	},
+	-- log level to use: info, warn, error
+	log_level = "info",
+})
+
+return config
