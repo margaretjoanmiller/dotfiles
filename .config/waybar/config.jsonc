@@ -8,65 +8,65 @@
   // === Positions ===
 
   "modules-left": [
-    "custom/ws",            // window icon
+    "custom/ws", // window icon
     "custom/left1",
 
-    "niri/workspaces",  // workspaces
+    "niri/workspaces", // workspaces
     "custom/right1",
 
     "custom/paddw",
-    "niri/window"       // window title
+    "niri/window" // window title
   ],
 
   "modules-center": [
     "custom/paddc",
-    // "custom/cpuinfo",       // temperature
+    "custom/notification", // temperature
 
     "custom/left3",
-    "memory",               // memory
+    "memory", // memory
 
     "custom/left4",
     // "custom/cpu",           // cpu
-    "cpu",                  // cpu
+    "cpu", // cpu
     "custom/leftin1",
 
     "custom/left5",
-    "custom/distro",        // distro icon
+    "custom/distro", // distro icon
     "custom/right2",
 
     "custom/rightin1",
-    "idle_inhibitor",       // idle inhibitor
-    "clock#time",           // time
+    "idle_inhibitor", // idle inhibitor
+    "clock#time", // time
     "custom/right3",
 
-    "clock#date",           // date
+    "clock#date", // date
     "custom/right4",
     "custom/weather",
     "custom/right4",
 
-    "custom/wifi",          // wi-fi
-    "bluetooth",            // bluetooth
-    "custom/update",        // system update
+    "custom/wifi", // wi-fi
+    "bluetooth", // bluetooth
+    "custom/update", // system update
     "custom/right5"
   ],
 
   "modules-right": [
     "tray",
     "custom/left6",
-    "custom/media",         // media info
+    "custom/media", // media info
 
     "custom/left6",
-    "pulseaudio",           // output device
+    "pulseaudio", // output device
 
     "custom/left7",
     // "custom/backlight",     // brightness
-    "backlight",            // brightness
+    "backlight", // brightness
 
     "custom/left8",
-    "battery",              // battery
+    "battery", // battery
 
     "custom/leftin2",
-    "custom/power"          // power button
+    "custom/power" // power button
   ],
 
   // === Modules ===
@@ -99,8 +99,7 @@
     "rewrite": {
       // == Desktop ==
 
-      "": 
-        "<span foreground='#89b4fa'> </span> niri",
+      "": "<span foreground='#89b4fa'> </span> niri",
 
       // == Terminal ==
 
@@ -112,65 +111,43 @@
 
       // == Browser ==
 
-      "(.*)Mozilla Firefox": 
-        "<span foreground='#f38ba8'>󰈹 </span> Firefox",
-      "(.*) — Mozilla Firefox": 
-        "<span foreground='#f38ba8'>󰈹 </span> $1",
+      "(.*)Mozilla Firefox": "<span foreground='#f38ba8'>󰈹 </span> Firefox",
+      "(.*) — Mozilla Firefox": "<span foreground='#f38ba8'>󰈹 </span> $1",
 
-      "(.*)LibreWolf": 
-        "<span foreground='#99d1db'>󰈹 </span> Firefox",
-      "(.*) — LibreWolf": 
-        "<span foreground='#99d1db'>󰈹 </span> $1",
+      "(.*)LibreWolf": "<span foreground='#99d1db'>󰈹 </span> Firefox",
+      "(.*) — LibreWolf": "<span foreground='#99d1db'>󰈹 </span> $1",
 
-      "(.*)Zen Browser": 
-        "<span foreground='#cdd6f4'>󰈹 </span> Zen Browser",
-      "(.*) — Zen Browser": 
-        "<span foreground='#cdd6f4'>󰈹 </span> $1",
+      "(.*)Zen Browser": "<span foreground='#cdd6f4'>󰈹 </span> Zen Browser",
+      "(.*) — Zen Browser": "<span foreground='#cdd6f4'>󰈹 </span> $1",
 
       // == Development ==
 
-      "(.*) - Visual Studio Code": 
-        "<span foreground='#89b4fa'>󰨞 </span> $1",
-      "(.*)Visual Studio Code": 
-        "<span foreground='#89b4fa'>󰨞 </span> Visual Studio Code",
+      "(.*) - Visual Studio Code": "<span foreground='#89b4fa'>󰨞 </span> $1",
+      "(.*)Visual Studio Code": "<span foreground='#89b4fa'>󰨞 </span> Visual Studio Code",
 
-      "nvim": 
-        "<span foreground='#a6e3a1'> </span> Neovim",
-      "nvim (.*)": 
-        "<span foreground='#a6e3a1'> </span> $1",
+      "nvim": "<span foreground='#a6e3a1'> </span> Neovim",
+      "nvim (.*)": "<span foreground='#a6e3a1'> </span> $1",
 
-      "vim": 
-        "<span foreground='#a6e3a1'> </span> Vim",
-      "vim (.*)": 
-        "<span foreground='#a6e3a1'> </span> $1",
+      "vim": "<span foreground='#a6e3a1'> </span> Vim",
+      "vim (.*)": "<span foreground='#a6e3a1'> </span> $1",
 
-      "Godot": 
-        "<span foreground='#89b4fa'> </span> Godot Engine",
-      "Godot Engine - (.*)": 
-        "<span foreground='#89b4fa'> </span> $1",
-      "(.*) - Godot Engine": 
-        "<span foreground='#89b4fa'> </span> $1",
+      "Godot": "<span foreground='#89b4fa'> </span> Godot Engine",
+      "Godot Engine - (.*)": "<span foreground='#89b4fa'> </span> $1",
+      "(.*) - Godot Engine": "<span foreground='#89b4fa'> </span> $1",
 
       // == Media ==
 
-      "(.*)Spotify": 
-        "<span foreground='#a6e3a1'> </span> Spotify",
-      "(.*)Spotify Premium": 
-        "<span foreground='#a6e3a1'> </span> Spotify Premium",
+      "(.*)Spotify": "<span foreground='#a6e3a1'> </span> Spotify",
+      "(.*)Spotify Premium": "<span foreground='#a6e3a1'> </span> Spotify Premium",
 
-      "OBS(.*)": 
-        "<span foreground='#a6adc8'>󰐌 </span> OBS Studio",
+      "OBS(.*)": "<span foreground='#a6adc8'>󰐌 </span> OBS Studio",
 
-      "VLC media player": 
-        "<span foreground='#fab387'>󰕼 </span> VLC Media Player",
-      "(.*) - VLC media player": 
-        "<span foreground='#fab387'>󰕼 </span> $1",
+      "VLC media player": "<span foreground='#fab387'>󰕼 </span> VLC Media Player",
+      "(.*) - VLC media player": "<span foreground='#fab387'>󰕼 </span> $1",
 
-      "(.*) - mpv": 
-        "<span foreground='#cba6f7'> </span> $1",
+      "(.*) - mpv": "<span foreground='#cba6f7'> </span> $1",
 
-      "GNU Image Manipulation Program": 
-        "<span foreground='#a6adc8'> </span> GNU Image Manipulation Program",
+      "GNU Image Manipulation Program": "<span foreground='#a6adc8'> </span> GNU Image Manipulation Program",
 
       "qView": "  qView",
 
@@ -180,33 +157,25 @@
 
       // == Social ==
 
-      "vesktop": 
-        "<span foreground='#89b4fa'> </span> Discord",
+      "vesktop": "<span foreground='#89b4fa'> </span> Discord",
 
       "• Discord(.*)": "Discord$1",
-      "(.*)Discord(.*)": 
-        "<span foreground='#89b4fa'> </span> $1Discord$2",
+      "(.*)Discord(.*)": "<span foreground='#89b4fa'> </span> $1Discord$2",
 
       // == Documents ==
 
-      "ONLYOFFICE Desktop Editors": 
-        "<span foreground='#f38ba8'> </span> OnlyOffice Desktop",
+      "ONLYOFFICE Desktop Editors": "<span foreground='#f38ba8'> </span> OnlyOffice Desktop",
 
-      "(.*).docx": 
-        "<span foreground='#89b4fa'> </span> $1.docx",
-      "(.*).xlsx": 
-        "<span foreground='#a6e3a1'> </span> $1.xlsx",
-      "(.*).pptx": 
-        "<span foreground='#fab387'> </span> $1.pptx",
-      "(.*).pdf": 
-        "<span foreground='#f38ba8'> </span> $1.pdf",
+      "(.*).docx": "<span foreground='#89b4fa'> </span> $1.docx",
+      "(.*).xlsx": "<span foreground='#a6e3a1'> </span> $1.xlsx",
+      "(.*).pptx": "<span foreground='#fab387'> </span> $1.pptx",
+      "(.*).pdf": "<span foreground='#f38ba8'> </span> $1.pdf",
 
       "/": "  File Manager",
 
       // == System ==
 
-      "Timeshift-gtk": 
-        "<span foreground='#a6e3a1'> </span> Timeshift",
+      "Timeshift-gtk": "<span foreground='#a6e3a1'> </span> Timeshift",
 
       "Authenticate": "  Authenticate"
     }
@@ -299,12 +268,9 @@
       "on-click-right": "mode",
 
       "format": {
-        "months": 
-          "<span color='#b4befe'><b>{}</b></span>",
-        "weekdays": 
-          "<span color='#a6adc8' font='7'>{}</span>",
-        "today": 
-          "<span color='#f38ba8'><b>{}</b></span>"
+        "months": "<span color='#b4befe'><b>{}</b></span>",
+        "weekdays": "<span color='#a6adc8' font='7'>{}</span>",
+        "today": "<span color='#f38ba8'><b>{}</b></span>"
       }
     },
 
@@ -335,16 +301,11 @@
     "format-connected": "󰂱",
     "format-connected-battery": "󰂱",
 
-    "tooltip-format": 
-      "{num_connections} connected",
-    "tooltip-format-disabled": 
-      "Bluetooth Disabled",
-    "tooltip-format-connected": 
-      "{num_connections} connected\n{device_enumerate}",
-    "tooltip-format-enumerate-connected": 
-      "{device_alias}",
-    "tooltip-format-enumerate-connected-battery": 
-      "{device_alias}: {device_battery_percentage}%",
+    "tooltip-format": "{num_connections} connected",
+    "tooltip-format-disabled": "Bluetooth Disabled",
+    "tooltip-format-connected": "{num_connections} connected\n{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}",
+    "tooltip-format-enumerate-connected-battery": "{device_alias}: {device_battery_percentage}%",
 
     "on-click": "~/.config/waybar/scripts/bluetooth-menu.sh",
     "on-click-right": "kitty --title '󰂯  Bluetooth TUI' bash -c bluetui",
@@ -439,6 +400,27 @@
     "tooltip": true,
     "tooltip-format": "Power Menu",
     "on-click": "~/.config/waybar/scripts/power-menu.sh"
+  },
+
+  "custom/notification": {
+    "tooltip": false,
+    "format": "{icon}",
+    "format-icons": {
+      "notification": "<span foreground='red'><sup></sup></span>",
+      "none": "",
+      "dnd-notification": "<span foreground='red'><sup></sup></span>",
+      "dnd-none": "",
+      "inhibited-notification": "<span foreground='red'><sup></sup></span>",
+      "inhibited-none": "",
+      "dnd-inhibited-notification": "<span foreground='red'><sup></sup></span>",
+      "dnd-inhibited-none": ""
+    },
+    "return-type": "json",
+    "exec-if": "which swaync-client",
+    "exec": "swaync-client -swb",
+    "on-click": "swaync-client -t -sw",
+    "on-click-right": "swaync-client -d -sw",
+    "escape": true
   },
 
   // === Padding ===

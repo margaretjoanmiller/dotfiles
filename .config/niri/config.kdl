@@ -1,6 +1,6 @@
-spawn-at-startup "/usr/lib/polkit-kde-authentication-agent-1"
-spawn-at-startup "xwayland-satellite"
+spawn-at-startup "/usr/libexec/kf6/polkit-kde-authentication-agent-1"
 spawn-at-startup "swww-daemon"
+spawn-at-startup "wl-paste --watch cliphist store"
 
 environment {
     DISPLAY ":0"
@@ -34,7 +34,7 @@ input {
     touchpad {
         // off
         tap
-        // dwt
+        dwt
         // dwtp
         // drag-lock
         natural-scroll
@@ -61,6 +61,10 @@ input {
         // scroll-method "on-button-down"
         // scroll-button 273
         // middle-emulation
+    }
+
+    touch {
+      off
     }
 
     // Uncomment this to make the mouse warp to the center of newly focused windows.
@@ -346,6 +350,7 @@ binds {
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Mod+T { spawn "wezterm-gui" "start"; }
     Mod+D { spawn "fuzzel"; }
+    Mod+Shift+C { spawn "cliphist-fuzzel"; }
     Super+Alt+L { spawn "gtklock"; }
 
     Mod+E { spawn "emacsclient" "-c"; }
@@ -359,6 +364,11 @@ binds {
     XF86AudioRaiseVolume allow-when-locked=true { spawn "bash" "-c" "wpctl set-volume @DEFAULT_AUDIO_SINK@ 2%+ && wpctl get-volume @DEFAULT_AUDIO_SINK@ | sed 's/[^0-9]//g' > $XDG_RUNTIME_DIR/wob.sock" ; }
     XF86AudioLowerVolume allow-when-locked=true { spawn "bash" "-c" "wpctl set-volume @DEFAULT_AUDIO_SINK@ 2%- && wpctl get-volume @DEFAULT_AUDIO_SINK@ | sed 's/[^0-9]//g' > $XDG_RUNTIME_DIR/wob.sock"; }
     XF86AudioMute        allow-when-locked=true { spawn "bash" "-c" "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle && (wpctl get-volume @DEFAULT_AUDIO_SINK@ | grep -q MUTED && echo 0 > $XDG_RUNTIME_DIR/wob.sock) || wpctl get-volume @DEFAULT_AUDIO_SINK@ | sed 's/[^0-9]//g' > $XDG_RUNTIME_DIR/wob.sock"; }
+
+    XF86AudioPlay allow-when-locked=true {spawn "playerctl" "play-pause";}
+    XF86AudioPause allow-when-locked=true {spawn "playerctl" "play-pause";}
+    XF86AudioPrev allow-when-locked=true {spawn "playerctl" "previous";}
+    XF86AudioNext allow-when-locked=true {spawn "playerctl" "next";}
 
     XF86MonBrightnessUp         allow-when-locked=true { spawn "bash" "-c" "light -A 5 && light -G | cut -d'.' -f1 > $XDG_RUNTIME_DIR/wob.sock"; }
     XF86MonBrightnessDown       allow-when-locked=true { spawn "bash" "-c" "light -U 5 && light -G | cut -d'.' -f1 > $XDG_RUNTIME_DIR/wob.sock"; }
