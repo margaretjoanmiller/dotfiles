@@ -16,6 +16,8 @@ fish_add_path -U ~/.deno/bin
 alias vim="nvim"
 alias vi="nvim"
 alias kubectl="kubecolor"
+alias ls="eza"
+alias cat="bat"
 
 if status is-interactive
     # Commands to run in interactive sessions can go here
