@@ -7,8 +7,76 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "edit_predictions": {
+    "mode": "subtle"
+  },
+  "show_edit_predictions": true,
+  "context_servers": {
+    "mcp-server-sequential-thinking": {
+      "source": "extension",
+      "enabled": true,
+      "settings": {}
+    },
+    "shadcn": {
+      "source": "custom",
+      "enabled": true,
+      "command": "pnpx",
+      "args": ["shadcn@latest", "mcp"]
+    },
+    "playwright": {
+      "source": "custom",
+      "command": "pnpx",
+      "args": ["@playwright/mcp@latest"]
+    }
+  },
+  "agent": {
+    "profiles": {
+      "ask": {
+        "name": "Ask",
+        "tools": {
+          "contents": true,
+          "diagnostics": true,
+          "fetch": true,
+          "list_directory": true,
+          "project_notifications": false,
+          "now": true,
+          "find_path": true,
+          "read_file": true,
+          "open": true,
+          "grep": true,
+          "thinking": true,
+          "web_search": true
+        },
+        "enable_all_context_servers": false,
+        "context_servers": {
+          "shadcn": {
+            "tools": {
+              "get_add_command_for_items": true,
+              "get_audit_checklist": true,
+              "get_item_examples_from_registries": true,
+              "get_project_registries": true,
+              "list_items_in_registries": true,
+              "view_items_in_registries": true,
+              "search_items_in_registries": true
+            }
+          },
+          "mcp-server-sequential-thinking": {
+            "tools": {
+              "sequentialthinking": true
+            }
+          }
+        }
+      }
+    },
+    "default_profile": "ask",
+    "default_model": {
+      "provider": "zed.dev",
+      "model": "gemini-2.5-pro"
+    },
+    "model_parameters": []
+  },
   "minimap": {
-    "show": "auto"
+    "show": "never"
   },
   "buffer_font_family": "CaskaydiaCove Nerd Font Mono",
   "ui_font_family": "FiraCode Nerd Font Propo",
@@ -19,10 +87,21 @@
   "relative_line_numbers": true,
   "icon_theme": "Catppuccin Mocha",
   "ui_font_size": 16,
-  "buffer_font_size": 15,
+  "buffer_font_size": 16,
+  "autosave": "on_focus_change",
   "theme": {
     "mode": "dark",
     "light": "One Light",
     "dark": "Rosé Pine"
+  },
+  "tabs": { "file_icons": true, "git_status": true },
+  "indent_guides": { "coloring": "indent_aware" },
+  "terminal": { "shell": { "program": "fish" } },
+  "auto_install_extensions": {
+    "html": true,
+    "dockerfile": true,
+    "docker-compose": true,
+    "biome": true,
+    "rose-pine-theme": true
   }
 }

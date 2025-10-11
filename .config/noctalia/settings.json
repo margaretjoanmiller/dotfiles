@@ -6,13 +6,15 @@
         ],
         "position": "center",
         "sortByMostUsed": true,
+        "terminalCommand": "wezterm",
         "useApp2Unit": false
     },
     "audio": {
         "cavaFrameRate": 60,
         "mprisBlacklist": [
+            "tubular"
         ],
-        "preferredPlayer": "",
+        "preferredPlayer": "strawberry",
         "visualizerType": "linear",
         "volumeOverdrive": false,
         "volumeStep": 5
@@ -49,7 +51,8 @@
                     "autoHide": true,
                     "id": "ActiveWindow",
                     "scrollingMode": "hover",
-                    "showIcon": true
+                    "showIcon": true,
+                    "width": 145
                 },
                 {
                     "autoHide": true,
@@ -96,10 +99,11 @@
                     "id": "Brightness"
                 },
                 {
+                    "customFont": "",
                     "formatHorizontal": "HH:mm ddd, MMM dd",
                     "formatVertical": "HH mm - dd MM",
                     "id": "Clock",
-                    "useMonospacedFont": true,
+                    "useCustomFont": false,
                     "usePrimaryColor": true
                 },
                 {
@@ -116,17 +120,21 @@
     },
     "colorSchemes": {
         "darkMode": true,
-        "matugenSchemeType": "scheme-fruit-salad",
+        "generateTemplatesForPredefined": true,
+        "matugenSchemeType": "scheme-expressive",
         "predefinedScheme": "Catppuccin",
         "useWallpaperColors": true
     },
+    "controlCenter": {
+        "position": "close_to_bar_button"
+    },
     "dock": {
-        "autoHide": false,
         "backgroundOpacity": 1,
-        "exclusive": false,
+        "displayMode": "always_visible",
         "floatingRatio": 1,
         "monitors": [
         ],
+        "onlySameOutput": true,
         "pinnedApps": [
         ]
     },
@@ -151,19 +159,6 @@
         "use12hourFormat": false,
         "useFahrenheit": true
     },
-    "matugen": {
-        "enableUserTemplates": true,
-        "foot": true,
-        "fuzzel": true,
-        "ghostty": true,
-        "gtk3": true,
-        "gtk4": true,
-        "kitty": false,
-        "pywalfox": false,
-        "qt5": true,
-        "qt6": true,
-        "vesktop": false
-    },
     "network": {
         "wifiEnabled": true
     },
@@ -180,7 +175,7 @@
         "alwaysOnTop": false,
         "criticalUrgencyDuration": 15,
         "doNotDisturb": false,
-        "lastSeenTs": 1759383782000,
+        "lastSeenTs": 1760168780000,
         "location": "top_right",
         "lowUrgencyDuration": 3,
         "monitors": [
@@ -201,21 +196,35 @@
         "colorRange": "limited",
         "directory": "/home/x4d6165/Videos",
         "frameRate": 60,
-        "quality": "very_high",
+        "quality": "medium",
         "showCursor": true,
         "videoCodec": "h264",
         "videoSource": "portal"
     },
     "settingsVersion": 3,
+    "templates": {
+        "enableUserTemplates": false,
+        "foot": false,
+        "fuzzel": false,
+        "ghostty": false,
+        "gtk": false,
+        "kitty": false,
+        "pywalfox": false,
+        "qt": false,
+        "vesktop": false
+    },
     "ui": {
-        "fontBillboard": "Inter",
         "fontDefault": "Roboto",
+        "fontDefaultScale": 1,
         "fontFixed": "CaskaydiaCove Nerd Font Mono",
+        "fontFixedScale": 1,
         "idleInhibitorEnabled": false,
         "monitorsScaling": [
-        ]
+        ],
+        "tooltipsEnabled": true
     },
     "wallpaper": {
+        "defaultWallpaper": "/home/x4d6165/.config/quickshell/noctalia-shell/Assets/Wallpaper/noctalia.png",
         "directory": "/home/x4d6165/wallpapers/",
         "enableMultiMonitorDirectories": false,
         "enabled": true,
@@ -225,7 +234,7 @@
             {
                 "directory": "/home/x4d6165/wallpapers/",
                 "name": "eDP-1",
-                "wallpaper": "/home/x4d6165/wallpapers//133407010007.jpg"
+                "wallpaper": "/home/x4d6165/wallpapers//133407010036.jpg"
             }
         ],
         "randomEnabled": true,
