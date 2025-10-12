@@ -65,6 +65,8 @@
             ],
             "right": [
                 {
+                    "blacklist": [
+                    ],
                     "id": "Tray"
                 },
                 {
@@ -126,7 +128,30 @@
         "useWallpaperColors": true
     },
     "controlCenter": {
-        "position": "close_to_bar_button"
+        "position": "close_to_bar_button",
+        "quickSettingsStyle": "compact",
+        "widgets": {
+            "quickSettings": [
+                {
+                    "id": "WiFi"
+                },
+                {
+                    "id": "Bluetooth"
+                },
+                {
+                    "id": "Notifications"
+                },
+                {
+                    "id": "ScreenRecorder"
+                },
+                {
+                    "id": "PowerProfile"
+                },
+                {
+                    "id": "WallpaperSelector"
+                }
+            ]
+        }
     },
     "dock": {
         "backgroundOpacity": 1,
@@ -175,7 +200,7 @@
         "alwaysOnTop": false,
         "criticalUrgencyDuration": 15,
         "doNotDisturb": false,
-        "lastSeenTs": 1760168780000,
+        "lastSeenTs": 1760205750000,
         "location": "top_right",
         "lowUrgencyDuration": 3,
         "monitors": [
@@ -184,6 +209,7 @@
         "respectExpireTimeout": false
     },
     "osd": {
+        "alwaysOnTop": false,
         "autoHideMs": 2000,
         "enabled": true,
         "location": "top_right",
@@ -203,15 +229,22 @@
     },
     "settingsVersion": 3,
     "templates": {
+        "discord": false,
+        "discord_armcord": false,
+        "discord_dorion": false,
+        "discord_equibop": false,
+        "discord_lightcord": false,
+        "discord_vesktop": false,
+        "discord_webcord": false,
         "enableUserTemplates": false,
         "foot": false,
         "fuzzel": false,
         "ghostty": false,
         "gtk": false,
+        "kcolorscheme": false,
         "kitty": false,
         "pywalfox": false,
-        "qt": false,
-        "vesktop": false
+        "qt": false
     },
     "ui": {
         "fontDefault": "Roboto",
@@ -234,7 +267,7 @@
             {
                 "directory": "/home/x4d6165/wallpapers/",
                 "name": "eDP-1",
-                "wallpaper": "/home/x4d6165/wallpapers//133407010036.jpg"
+                "wallpaper": "/home/x4d6165/wallpapers//133407010009.jpg"
             }
         ],
         "randomEnabled": true,
