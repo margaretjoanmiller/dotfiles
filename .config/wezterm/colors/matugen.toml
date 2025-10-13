@@ -2,27 +2,27 @@
 ansi = [
   '#12140b',
   '#ffb4ab',
-  '#bbce8c',
-  '#adcfad',
-  '#ffaedc',
-  '#ffaedc',
-  '#adcfad',
+  '#b9cf8d',
+  '#accfae',
+  '#ffaeda',
+  '#ffaeda',
+  '#accfae',
   '#e3e4d3',
 ]
 background = '#12140b'
 brights = [
-  '#90937c',
-  '#adcfad',
-  '#3d4c18',
+  '#8f937c',
+  '#accfae',
+  '#3b4c19',
   '#1f2116',
-  '#6e3158',
-  '#ffd8eb',
-  '#454836',
+  '#6f3157',
+  '#ffd8ea',
+  '#454936',
   '#e3e4d3',
 ]
-compose_cursor = '#ffaedc'
-cursor_bg = '#ffaedc'
-cursor_border = '#ffaedc'
+compose_cursor = '#ffaeda'
+cursor_bg = '#ffaeda'
+cursor_border = '#ffaeda'
 cursor_fg = '#e3e4d3'
 foreground = '#e3e4d3'
 scrollbar_thumb = '#585b70'
@@ -40,7 +40,7 @@ background = '#12140b'
 inactive_tab_edge = '#313244'
 
 [colors.tab_bar.active_tab]
-bg_color = '#ffaedc'
+bg_color = '#ffaeda'
 fg_color = '#12140b'
 intensity = 'Normal'
 italic = false

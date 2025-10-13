@@ -200,7 +200,7 @@
         "alwaysOnTop": false,
         "criticalUrgencyDuration": 15,
         "doNotDisturb": false,
-        "lastSeenTs": 1760205750000,
+        "lastSeenTs": 1760376207000,
         "location": "top_right",
         "lowUrgencyDuration": 3,
         "monitors": [
@@ -236,15 +236,15 @@
         "discord_lightcord": false,
         "discord_vesktop": false,
         "discord_webcord": false,
-        "enableUserTemplates": false,
+        "enableUserTemplates": true,
         "foot": false,
-        "fuzzel": false,
+        "fuzzel": true,
         "ghostty": false,
-        "gtk": false,
-        "kcolorscheme": false,
+        "gtk": true,
+        "kcolorscheme": true,
         "kitty": false,
         "pywalfox": false,
-        "qt": false
+        "qt": true
     },
     "ui": {
         "fontDefault": "Roboto",
@@ -258,7 +258,7 @@
     },
     "wallpaper": {
         "defaultWallpaper": "/home/x4d6165/.config/quickshell/noctalia-shell/Assets/Wallpaper/noctalia.png",
-        "directory": "/home/x4d6165/wallpapers/",
+        "directory": "/home/x4d6165/wallpapers",
         "enableMultiMonitorDirectories": false,
         "enabled": true,
         "fillColor": "#000000",
@@ -267,7 +267,7 @@
             {
                 "directory": "/home/x4d6165/wallpapers/",
                 "name": "eDP-1",
-                "wallpaper": "/home/x4d6165/wallpapers//133407010009.jpg"
+                "wallpaper": "/home/x4d6165/wallpapers/133407010017.jpg"
             }
         ],
         "randomEnabled": true,
