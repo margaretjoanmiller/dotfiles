@@ -1,4 +1,3 @@
-spawn-at-startup "/usr/libexec/kf6/polkit-kde-authentication-agent-1"
 spawn-at-startup "wl-paste --watch cliphist store"
 
 environment {
@@ -354,7 +353,8 @@ binds {
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Mod+T { spawn "wezterm-gui" "start"; }
-    Mod+D { spawn "fuzzel"; }
+    Mod+D { spawn "vicinae" "open"; }
+    Mod+Shift+D { spawn "fuzzel"; }
     Mod+Shift+C { spawn "sh" "-c" "qs -c noctalia-shell ipc call launcher clipboard"; }
     Mod+Alt+L { spawn "qs" "-c" "noctalia-shell" "ipc" "call" "lockScreen" "toggle"; }
 

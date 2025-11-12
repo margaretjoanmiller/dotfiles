@@ -6,7 +6,6 @@
 -- -------------------------------------------------------------------
 
 local wezterm = require("wezterm")
-local theme = wezterm.plugin.require("https://github.com/neapsix/wezterm").main
 local smart_splits = wezterm.plugin.require("https://github.com/mrjones2014/smart-splits.nvim")
 local config = wezterm.config_builder()
 
@@ -141,8 +140,8 @@ config = {
 	-- Aesthetic Night Colorscheme
 	bold_brightens_ansi_colors = true,
 
-	colors = theme.colors(),
-	window_frame = theme.window_frame(),
+	color_scheme_dirs = {"./colors"},
+	color_scheme = "Noctalia",
 
 	-- Padding
 	window_padding = {

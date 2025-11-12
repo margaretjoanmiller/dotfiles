@@ -12,6 +12,7 @@ fish_add_path -U ~/.elan/bin
 fish_add_path -U ~/.cargo/bin
 fish_add_path -U ~/go/bin
 fish_add_path -U ~/.deno/bin
+fish_add_path -U ~/bin
 fish_add_path -U ~/opt/istio/bin
 
 alias vim="nvim"
@@ -20,6 +21,7 @@ alias kubectl="kubecolor"
 alias rm="trash"
 alias ls="eza --icons -l"
 alias cat="bat -P --style=plain"
+alias sudo="run0"
 
 if status is-interactive
     # Commands to run in interactive sessions can go here

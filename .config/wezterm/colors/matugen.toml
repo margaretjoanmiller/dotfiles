@@ -1,30 +1,30 @@
 [colors]
 ansi = [
-  '#12140b',
+  '#15130b',
   '#ffb4ab',
-  '#b9cf8d',
-  '#accfae',
-  '#ffaeda',
-  '#ffaeda',
-  '#accfae',
-  '#e3e4d3',
+  '#a9d0b4',
+  '#d0c6a2',
+  '#d9c76f',
+  '#d9c76f',
+  '#d0c6a2',
+  '#e8e2d4',
 ]
-background = '#12140b'
+background = '#15130b'
 brights = [
-  '#8f937c',
-  '#accfae',
-  '#3b4c19',
-  '#1f2116',
-  '#6f3157',
-  '#ffd8ea',
-  '#454936',
-  '#e3e4d3',
+  '#969080',
+  '#d0c6a2',
+  '#2b4e39',
+  '#222017',
+  '#524600',
+  '#f7e388',
+  '#4a4739',
+  '#e8e2d4',
 ]
-compose_cursor = '#ffaeda'
-cursor_bg = '#ffaeda'
-cursor_border = '#ffaeda'
-cursor_fg = '#e3e4d3'
-foreground = '#e3e4d3'
+compose_cursor = '#d9c76f'
+cursor_bg = '#d9c76f'
+cursor_border = '#d9c76f'
+cursor_fg = '#e8e2d4'
+foreground = '#e8e2d4'
 scrollbar_thumb = '#585b70'
 selection_bg = '#585b70'
 selection_fg = '#cdd6f4'
@@ -36,19 +36,19 @@ visual_bell = '#313244'
 17 = '#f5e0dc'
 
 [colors.tab_bar]
-background = '#12140b'
+background = '#15130b'
 inactive_tab_edge = '#313244'
 
 [colors.tab_bar.active_tab]
-bg_color = '#ffaeda'
-fg_color = '#12140b'
+bg_color = '#d9c76f'
+fg_color = '#15130b'
 intensity = 'Normal'
 italic = false
 strikethrough = false
 underline = 'None'
 
 [colors.tab_bar.inactive_tab]
-bg_color = '#12140b'
+bg_color = '#15130b'
 fg_color = '#cdd6f4'
 intensity = 'Normal'
 italic = false
