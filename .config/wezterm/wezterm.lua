@@ -187,3 +187,4 @@ smart_splits.apply_to_config(config, {
 })
 
 return config
+
