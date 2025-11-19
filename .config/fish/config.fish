@@ -18,6 +18,7 @@ fish_add_path -U ~/bin
 fish_add_path -U ~/opt/istio/bin
 fish_add_path -U ~/.dotnet
 fish_add_path -U ~/.dotnet/tools
+fish_add_path -U ~/.config/emacs/bin
 
 alias vim="nvim"
 alias vi="nvim"
