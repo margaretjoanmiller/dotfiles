@@ -136,7 +136,7 @@
         }
     },
     "battery": {
-        "chargingMode": 0
+        "chargingMode": 2
     },
     "brightness": {
         "brightnessStep": 5,
@@ -355,10 +355,10 @@
     },
     "templates": {
         "alacritty": false,
-        "code": false,
+        "code": true,
         "discord": true,
         "enableUserTemplates": true,
-        "foot": false,
+        "foot": true,
         "fuzzel": true,
         "ghostty": false,
         "gtk": true,
@@ -368,7 +368,7 @@
         "qt": true,
         "spicetify": false,
         "vicinae": true,
-        "walker": false,
+        "walker": true,
         "wezterm": true
     },
     "ui": {
@@ -393,7 +393,7 @@
             {
                 "directory": "/home/x4d6165/wallpapers/",
                 "name": "eDP-1",
-                "wallpaper": "/home/x4d6165/wallpapers/133407010036.jpg"
+                "wallpaper": "/home/x4d6165/wallpapers/133407010001.jpg"
             }
         ],
         "overviewEnabled": false,
