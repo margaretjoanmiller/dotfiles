@@ -5,8 +5,6 @@ set -Ux MANPAGER "sh -c 'sed -u -e \"s/\\x1B\[[0-9;]*m//g; s/.\\x08//g\" | bat -
 
 set -Ux PNPM_HOME ~/.local/share/pnpm
 
-set -Ux DOTNET_ROOT ~/.dotnet
-
 fish_add_path -U ~/.bun/bin
 fish_add_path -U ~/.local/share/pnpm
 fish_add_path -U ~/.local/bin
