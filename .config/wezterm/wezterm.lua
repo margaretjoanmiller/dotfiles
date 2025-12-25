@@ -186,5 +186,6 @@ smart_splits.apply_to_config(config, {
 	log_level = "info",
 })
 
+config.color_scheme = "Noctalia"
 return config
 

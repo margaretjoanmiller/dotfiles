@@ -1,30 +1,24 @@
 [colors]
-background=151407
-foreground=e7e3cc
-regular0=151407
-regular1=ffb4ab
-regular2=ffb77e
-regular3=d0ca73
-regular4=ffdcc3
-regular5=ffdcc3
-regular6=ffb77e
-regular7=e7e3cc
-bright0=3b3a2a
-bright1=ffb4ab
-bright2=ffb77e
-bright3=d0ca73
-bright4=ffdcc3
-bright5=ffdcc3
-bright6=ffb77e
-bright7=e7e3cc
-dim0=45475A
-dim1=F38BA8
-dim2=A6E3A1
-dim3=F9E2AF
-dim4=89B4FA
-dim5=F5C2E7
-dim6=94E2D5
-dim7=BAC2DE
-selection-foreground=ffb77e
-selection-background=4e2600
-cursor=4a482c e7e3cc
+background = 151407
+foreground = e8e3cc
+
+selection-background = d2c973
+selection-foreground = 353100
+
+regular0 = 4b482c
+regular1 = ffb4ab
+regular2 = ffb781
+regular3 = ffb781
+regular4 = d2c973
+regular5 = ffb781
+regular6 = ffb781
+regular7 = e8e3cc
+
+bright0  = cdc7a3
+bright1  = ffb4ab
+bright2  = ffb781
+bright3  = ffb781
+bright4  = d2c973
+bright5  = ffb781
+bright6  = ffb781
+bright7  = e8e3cc

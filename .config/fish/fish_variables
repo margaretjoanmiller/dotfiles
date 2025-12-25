@@ -1,6 +1,7 @@
 # This file contains fish universal variable definitions.
 # VERSION: 3.0
 SETUVAR --export CARAPACE_BRIDGES:zsh\x2cfish\x2cbash\x2cinshellisense
+SETUVAR DATABASE_URL:postgres\x3a//lion\x3apipgandalf\x40localhost\x3a5423/lion
 SETUVAR --export DOTNET_CLI_TELEMETRY_OPTOUT:1
 SETUVAR DOTNET_ROOT:\x1d
 SETUVAR --export EDITOR:nvim

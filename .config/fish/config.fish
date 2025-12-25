@@ -25,7 +25,6 @@ alias kubectl="kubecolor"
 alias rm="trash"
 alias ls="eza --icons -l"
 alias cat="bat -P --style=plain"
-alias sudo="doas"
 
 if status is-interactive
     # Commands to run in interactive sessions can go here

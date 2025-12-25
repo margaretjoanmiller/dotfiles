@@ -1,3 +1,6 @@
+[general]
+import = ["themes/noctalia.toml"]
+
 import = [
   "~/.config/alacritty/catppuccin-macchiato.toml"
 ]
